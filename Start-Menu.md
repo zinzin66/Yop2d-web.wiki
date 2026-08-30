@@ -1,3 +1,5 @@
+<img src="1000081213.jpg" alt="Start Menu Yop2D" width="100%">
+
 # Start Menu
 
 The Start Menu is the main hub when launching **Yop2D**. It is organized into two main sections: the branding and community panel on the left, and the project manager with templates on the right.
