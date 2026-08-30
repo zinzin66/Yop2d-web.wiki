@@ -1,4 +1,4 @@
-<img src="MenuDemarer.jpg" alt="Start Menu Yop2D" width="100%">
+!<img src="MenuDemarer.jpg" alt="Start Menu Yop2D" width="100%">
 
 # Start Menu
 
